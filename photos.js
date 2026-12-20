@@ -1,0 +1,62 @@
+/* PHOTOS. All free to use under the Unsplash or Pexels licence. Place names follow the photographer's own photo page.
+   VIEWS = the places you see when the hero shade opens. at = which part of the photo to show (0 to 1), zoom = how close,
+   drift = how fast it slides by, wing = 1 shows the airplane wing, cloud = small clouds below.
+   sky and sea are the light colours that fall into the cabin (red, green, blue from 0 to 1). */
+window.VIEWS=[
+ {id:'camiguin', place:'White Island, Camiguin',      src:'images/view-camiguin.webp',  at:[.44,.50],zoom:.94,drift:.012,wing:0,cloud:0,  sky:[.43,.74,.94],sea:[.06,.43,.58]},
+ {id:'albay',    place:'Mayon Volcano, Albay',        src:'images/view-mayon.webp',     at:[.50,.46],zoom:.88,drift:.006,wing:1,cloud:0,  sky:[.74,.64,.50],sea:[.66,.48,.40]},
+ {id:'bohol',    place:'Balicasag Island, Bohol',     src:'images/view-balicasag.webp', at:[.36,.54],zoom:.96,drift:.010,wing:0,cloud:.5, sky:[.30,.52,.66],sea:[.10,.44,.60]},
+ {id:'coron',    place:'Barracuda Lake, Coron',       src:'images/view-barracuda.webp', at:[.50,.50],zoom:.92,drift:.006,wing:0,cloud:0,  sky:[.80,.80,.72],sea:[.16,.34,.30]},
+ {id:'siargao',  place:'Kawhagan Island, Siargao',    src:'images/view-kawhagan.webp',  at:[.50,.50],zoom:.92,drift:.006,wing:1,cloud:.25,sky:[.60,.76,.84],sea:[.14,.42,.46]}
+];
+
+/* CREDITS for the list at the bottom of the page: [what it shows, photographer, link to the photo page] */
+window.CREDITS=[
+ ['Cabin window and wing (airline mark removed)','Julian Hochgesang','https://unsplash.com/photos/INDN7nOIVJ8'],
+ ['White Island and Camiguin','Nico Alumbro','https://unsplash.com/photos/7tn2pxCt3x0'],
+ ['White Island, sandbar','Ben Lodge','https://unsplash.com/photos/NawUdcgiBzI'],
+ ['White Island, boat','Ben Lodge','https://unsplash.com/photos/y3pRMcM26Ik'],
+ ['Cross in the sea, Camiguin','Bart Ros','https://unsplash.com/photos/AnkKSHqBha8'],
+ ['Mayon Volcano above the clouds','Rafael Loreto','https://unsplash.com/photos/vK6E0xSLb9s'],
+ ['Church tower near Mayon, Albay','Taylor Keeran','https://unsplash.com/photos/2gnXCQ-MCKo'],
+ ['Mayon from Legazpi City','Karlo King','https://unsplash.com/photos/UAzWuCqNReg'],
+ ['Balicasag Island, Bohol','Felix Schickel','https://www.pexels.com/photo/40600578/'],
+ ['Chocolate Hills, Bohol (portrait)','Mervin Concepcion Vergara','https://www.pexels.com/photo/8437713/'],
+ ['Loboc River, Bohol','Lukas Faust','https://www.pexels.com/photo/21077133/'],
+ ['Barracuda Lake, Coron','Jake Irish','https://unsplash.com/photos/R8UzGIwk4TQ'],
+ ['Boats along a cliff, Coron','Luca Buhl','https://www.pexels.com/photo/37819345/'],
+ ['Kayangan Lake, Coron','Carla Cervantes','https://unsplash.com/photos/mCKM9uNFhM0'],
+ ['Lagoons of Coron','Florian Delée','https://unsplash.com/photos/gK795m7I40Y'],
+ ['Cadlao Lagoon, El Nido','Mario von Rotz','https://unsplash.com/photos/TpLA7gYjZSk'],
+ ['Seven Commandos Beach, El Nido','Mario von Rotz','https://unsplash.com/photos/JHJFtHRnzfg'],
+ ['Kayak in a lagoon, El Nido','Roman Lezhnin','https://unsplash.com/photos/Tx6hqbZuHPo'],
+ ['Helicopter Island, El Nido','Cris Tagupa','https://unsplash.com/photos/WHDuMggGxoY'],
+ ['Marlboro Hills, Batanes','Eloisa Pugeda','https://unsplash.com/photos/0sCO9chblQA'],
+ ['Sabtang Island, Batanes','Samaria','https://unsplash.com/photos/6V825MX6OMQ'],
+ ['Hills of Basco, Batanes','Rexy Quieta','https://unsplash.com/photos/M6GsC4AGrEs'],
+ ['Kawhagan Island, Siargao','Alejandro Luengo','https://unsplash.com/photos/oFbf83nFh5M'],
+ ['Guyam Island, Siargao','Alejandro Luengo','https://unsplash.com/photos/4flavNqoVZc'],
+ ['White beach, Siargao Island','Adrien Brun','https://unsplash.com/photos/bVpbD3cwy7k'],
+ ['Coconut palms, Siargao','Michael Louie','https://unsplash.com/photos/Zw5aEvl5QjA'],
+ ['Pier in Siargao','Jess Silaya','https://unsplash.com/photos/QQmcdhERpMo'],
+ ['Palm over the river, Siargao','Yuriy Bogdanov','https://unsplash.com/photos/Za4po7o-DFU'],
+ ['Batad rice terraces, wide','Omri D. Cohen','https://unsplash.com/photos/n0cIllz0s08'],
+ ['Batad, path through the terraces','Helena Pfisterer','https://unsplash.com/photos/dEmyWfrA9oc'],
+ ['Batad valley','Helena Pfisterer','https://unsplash.com/photos/nlL7Pj0I3bQ'],
+ ['Street in Vigan','Tine Angeles','https://www.pexels.com/photo/4175000/'],
+ ['Kalesa in Vigan','Elmer Domingo','https://www.pexels.com/photo/37583917/'],
+ ['Paoay Church','Garley Gibson','https://www.pexels.com/photo/15553681/'],
+ ['Bangui wind farm','Lloyd Ericson Rodriguez','https://www.pexels.com/photo/35353502/'],
+ ['Kawasan Falls, Cebu','MJ Tangonan','https://unsplash.com/photos/jCIIInzOm-Y'],
+ ['Stream in Badian, Cebu','Toa Heftiba','https://unsplash.com/photos/LBMvueaBKT8'],
+ ['Turtle in Moalboal','Olga ga','https://unsplash.com/photos/iRgbLpf50IE'],
+ ['Reef edge, Moalboal','Josh Roland','https://unsplash.com/photos/4lrrhfLM86s'],
+ ['Sun over the sea, Moalboal','Shei B.','https://unsplash.com/photos/EOvJ-oqeFSw'],
+ ['Manila Cathedral','Simbyahero','https://unsplash.com/photos/gI_NIuwGSrc'],
+ ['Fort gate, Intramuros','German Rivera De La Torre','https://unsplash.com/photos/TBDUapl7H_4'],
+ ['Ongpin Street, Manila','Alexis Ricardo Alaurin','https://www.pexels.com/photo/28468727/'],
+ ['Small clouds from above','Bernd Dittrich','https://unsplash.com/photos/VPYlpvpftGM'],
+ ['Big cloud','Ali Abdul Rahman','https://unsplash.com/photos/l0PVhG5Af5E'],
+ ['Cloud bank','Jerome','https://unsplash.com/photos/pqfkN8WcdR8'],
+ ['Single cloud','engin akyurt','https://unsplash.com/photos/A9_IsUtjHm4']
+];

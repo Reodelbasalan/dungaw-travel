@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dungaw | Small-group and private tours in the Philippines</title>
+<meta name="description" content="Pull down the window shade and look at the next island. Small-group and private tours to 11 places in the Philippines, with day-by-day plans, best months and sample prices. Demo site.">
+<meta name="theme-color" content="#1d0611">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dungaw | The Philippines, from the window seat">
+<meta property="og:description" content="Pull down the shade and look at the next island. Tours to 11 places, with day-by-day plans and best months.">
+<meta property="og:image" content="https://reodelbasalan.github.io/dungaw-travel/images/share.jpg">
+<meta property="og:url" content="https://reodelbasalan.github.io/dungaw-travel/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/saira-xc-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sofia-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="images/view-camiguin.webp" as="image" type="image/webp">
+<link rel="stylesheet" href="style.css">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.className='mo'</script>
+</head>
+<body>
+<a class="skip" href="#tours">Skip to the tours</a>
+
+<header class="bar" id="bar">
+ <a class="logo" href="#top" aria-label="Dungaw, back to top"><svg viewBox="0 0 26 34" aria-hidden="true"><rect x="1.8" y="1.8" width="22.4" height="30.4" rx="9.6" fill="none" stroke="currentColor" stroke-width="3.6"/><g clip-path="url(#lc)"><rect class="logo-shade" x="3" y="3" width="20" height="28" fill="currentColor"/></g><clipPath id="lc"><rect x="5.4" y="5.4" width="15.2" height="23.2" rx="6.4"/></clipPath></svg><span>Dungaw</span></a>
+ <p class="alt" aria-hidden="true"><b id="alt">31,000</b> ft</p>
+ <nav class="nav" aria-label="Main"><a href="#tours">Tours</a><a href="#when">Best months</a><a href="#far">Travel time</a><a href="#how">How it works</a><a href="#faq">Questions</a></nav>
+ <a class="btn btn-s bar-cta" href="#ask"><span>Plan my trip</span></a>
+ <button class="menu-b" id="menuB" type="button" aria-expanded="false" aria-controls="menu"><span class="sr">Menu</span><i></i><i></i></button>
+</header>
+<nav class="menu" id="menu" aria-label="Menu" hidden><a href="#tours">Tours</a><a href="#when">Best months</a><a href="#far">Travel time</a><a href="#estimate">Trip estimate</a><a href="#how">How it works</a><a href="#faq">Questions</a><a href="#ask">Send an inquiry</a></nav>
+
+<main>
+<!-- HERO: the cabin window -->
+<section class="hero" id="top" aria-label="Welcome">
+ <div class="win" id="heroWin">
+  <span class="win-glass"><img id="heroStill" src="images/view-camiguin.webp" width="1545" height="1100" alt="White Island, a sandbar off Camiguin, with the mountains behind it" fetchpriority="high"></span>
+  <img class="win-frame" src="images/frame.webp" width="560" height="781" alt="">
+ </div>
+ <p class="pull" id="pull" aria-hidden="true"><svg viewBox="0 0 24 34"><path d="M12 2v26M4 21l8 9 8-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Pull the shade down</p>
+ <div class="look" id="look">
+  <p class="look-at" aria-live="polite"><span>Outside now</span><b id="place">White Island, Camiguin</b></p>
+  <div class="dots" id="dots" role="group" aria-label="Choose a view"></div>
+ </div>
+ <div class="hero-text">
+  <h1 class="h1"><span class="sr">The Philippines, from the window seat.</span><span aria-hidden="true">The Philippines, from the <span class="nb">wind<span class="oh" id="oh"><i class="oh-v"></i><i class="oh-s"></i></span>w</span> seat.</span></h1>
+  <p class="lead">Small-group and private trips to 11 places. <span class="mv">Pull the shade down</span><span class="st">Tap a small window</span> to look somewhere else.</p>
+  <div class="cta"><a class="btn" href="#tours"><span>See the tours</span></a><a class="link" id="heroTour" href="#tours">Open this trip</a></div>
+  <p class="demo">Demo site. Tours, prices and contact details are samples.</p>
+ </div>
+</section>
+
+<!-- TOURS: a cabin wall of windows -->
+<section class="tours" id="tours">
+ <div class="wrap">
+  <h2 class="h2">Pick a window</h2>
+  <form class="say" id="say" aria-label="Filter the tours">
+   Show me <label><span class="sr">Kind of trip</span><select name="kind"><option value="">any kind of trip</option><option value="beach">beaches and islands</option><option value="nature">hills and nature</option><option value="culture">old towns and culture</option><option value="active">something active</option></select></label>
+   for <label><span class="sr">Number of days</span><select name="days"><option value="">any number of days</option><option value="1-2">1 or 2 days</option><option value="3">3 days</option><option value="4">4 days</option></select></label>
+   in <label><span class="sr">Month</span><select name="month"><option value="">any month</option></select></label>
+   under <label><span class="sr">Budget per person</span><select name="max"><option value="">any price</option><option value="8000">₱8,000 each</option><option value="10000">₱10,000 each</option><option value="15000">₱15,000 each</option></select></label>
+  </form>
+  <p class="found"><span id="found" aria-live="polite"></span> <button type="button" class="link" id="clear" hidden>Clear</button></p>
+ </div>
+ <div class="cabin" id="cabin">
+  <ul class="row" id="row" tabindex="0" aria-label="Tours, scroll sideways"></ul>
+ </div>
+ <div class="wrap row-nav"><p>Tap a window for the day-by-day plan.</p><div><button type="button" class="arrow" id="prev" aria-label="Previous tours"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><button type="button" class="arrow" id="nextW" aria-label="More tours"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button></div></div>
+ <noscript><p class="wrap">Please turn on JavaScript to see the tours.</p></noscript>
+</section>
+
+<!-- THE DIVE: out of the window, through the clouds, down to the beach -->
+<section class="dive" id="dive" aria-label="What we take care of">
+ <div class="dive-in">
+  <div class="scene">
+   <picture><source media="(min-width:800px)" srcset="images/land-d.webp" width="1800" height="1180"><img class="land" src="images/land-m.webp" width="800" height="1500" alt="Helicopter Island in El Nido from above, with outrigger boats on turquoise water" loading="lazy"></picture>
+   <div class="haze"></div>
+   <img class="c c4" src="images/cloud-4.webp" width="900" height="675" alt="" loading="lazy">
+   <img class="c c2" src="images/cloud-2.webp" width="900" height="684" alt="" loading="lazy">
+   <img class="c c3" src="images/cloud-3.webp" width="860" height="774" alt="" loading="lazy">
+   <img class="c c1" src="images/cloud-1.webp" width="700" height="408" alt="" loading="lazy">
+   <img class="c c5" src="images/cloud-2.webp" width="900" height="684" alt="" loading="lazy">
+  </div>
+  <p class="dive-a" aria-hidden="true">The flight is the easy part.</p>
+  <div class="dive-b">
+   <h2 class="h2">We plan everything after you land.</h2>
+   <ul class="ticks"><li>Vans, boats and a bed for every night</li><li>A local guide who knows the day’s sea and weather</li><li>The current fees and permits, in writing</li><li>A plan B when the boats cannot sail</li></ul>
+  </div>
+  <div class="wall" aria-hidden="true"><i class="wp"></i><i class="wp"></i><i class="wp"></i><i class="wp"></i><img src="images/frame.webp" width="560" height="781" alt=""></div>
+ </div>
+</section>
+
+<!-- BEST MONTHS -->
+<section class="when" id="when">
+ <div class="wrap">
+  <h2 class="h2">Where is it good in <span class="hl" id="whenM">April</span>?</h2>
+  <p class="lead">Each window is a month. The more it is open, the more of our tours are in their best season.</p>
+  <div class="months" id="months" role="group" aria-label="Choose a month"></div>
+ </div>
+ <div class="good" id="good" aria-live="polite"></div>
+ <div class="wrap"><p class="fine">Based on PAGASA rainfall records and local guides. Weather changes, so nobody can promise you a clear day.</p></div>
+</section>
+
+<!-- TRAVEL TIME -->
+<section class="far" id="far">
+ <div class="wrap">
+  <h2 class="h2">How far is it, really?</h2>
+  <p class="lead">Hours on the move from Manila, shortest first. Flights to El Nido, Coron, Siargao and Batanes now leave from Clark, not from NAIA.</p>
+  <p class="key" aria-hidden="true"><span class="k-fly">Flight</span><span class="k-road">Road</span><span class="k-walk">On foot</span></p>
+  <ol class="legs" id="legs"></ol>
+  <p class="fine">About the usual travel time, checked in December 2026. Waiting at airports, terminals and ports is extra. Confirm schedules before you book.</p>
+ </div>
+</section>
+
+<!-- TRIP ESTIMATE -->
+<section class="est" id="estimate">
+ <div class="wrap est-g">
+  <form class="est-f" id="estF" aria-label="Trip estimate">
+   <h2 class="h2">What would it cost?</h2>
+   <label class="f-l">Where to<select name="tour"></select></label>
+   <div class="f-l" role="group" aria-label="How many people">How many people
+    <div class="step"><button type="button" id="less" aria-label="One person less"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><output id="ppl" aria-live="polite">2</output><button type="button" id="more" aria-label="One person more"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button></div></div>
+   <fieldset class="seg"><legend>How you travel</legend><label><input type="radio" name="mode" value="join" checked><span>Join a small group</span></label><label><input type="radio" name="mode" value="own"><span>Just us, private</span></label></fieldset>
+   <label class="sw" id="roomL"><input type="checkbox" name="room"><i></i><span>Nicer room <small id="roomS"></small></span></label>
+  </form>
+  <div class="tix-w"><div class="tix" id="tix">
+   <div class="tix-m"><div class="banig"></div>
+    <p class="tix-r"><span><small>From</small>Manila</span><svg viewBox="0 0 60 24" aria-hidden="true"><path d="M2 18C16 4 40 3 56 12" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/><use href="#pl" x="22" y="-4" width="17" height="17"/></svg><span><small>To</small><b id="tTo">El Nido</b></span></p>
+    <dl class="tix-d"><div><dt>Days</dt><dd id="tDays">4</dd></div><div><dt>People</dt><dd id="tPpl">2</dd></div><div><dt>Trip</dt><dd id="tMode">Group</dd></div></dl>
+    <p class="tix-p"><small>Per person</small><b id="tEach"></b></p>
+    <p class="tix-n" id="tNote"></p>
+   </div>
+   <div class="tix-s" id="stub"><p><small>Sample total</small><b id="tAll"></b></p><button type="button" class="btn btn-d" id="useIt"><span>Use this in my inquiry</span></button></div>
+  </div><p class="fine">Sample prices for this demo. Airfare and government fees are not included.</p></div>
+ </div>
+</section>
+
+<!-- HOW BOOKING WORKS -->
+<section class="how" id="how">
+ <img class="hc hc1" src="images/cloud-1.webp" width="700" height="408" alt="" loading="lazy"><img class="hc hc2" src="images/cloud-1.webp" width="700" height="408" alt="" loading="lazy"><img class="hc hc3" src="images/cloud-1.webp" width="700" height="408" alt="" loading="lazy">
+ <div class="wrap">
+  <h2 class="h2">From question to take-off</h2>
+  <div class="route" id="route"><svg class="route-s" aria-hidden="true"><path class="r-bg"/><path class="r-on"/><g class="r-pl"><use href="#pl" x="-17" y="-17" width="34" height="34"/></g></svg>
+   <ol><li><i class="stop"></i><h3>You ask</h3><p>Tell us the place, the month and how many you are. Asking is free and holds nothing yet.</p></li>
+   <li><i class="stop"></i><h3>We send a plan</h3><p>A day-by-day plan with the price, the current fees and flight options that match it.</p></li>
+   <li><i class="stop"></i><h3>You reserve</h3><p>A deposit holds the rooms and boats. You get the cancellation terms in writing before you pay.</p></li>
+   <li><i class="stop"></i><h3>You fly</h3><p>Three days before, we send pickup times, your guide’s contact and a packing list.</p></li></ol></div>
+ </div>
+</section>
+
+<!-- QUESTIONS -->
+<section class="faq" id="faq">
+ <div class="wrap faq-g">
+  <h2 class="h2">Good questions</h2>
+  <div class="qs">
+   <details><summary>Is airfare included?</summary><p>No. Prices cover the land part: rooms, rides, boats, guides and the meals listed. We suggest flights that fit the plan, and you book them in your own name.</p></details>
+   <details><summary>What if a storm cancels the boats?</summary><p>Safety comes first, so boats stay in port when the coast guard says so. We switch to a land day or another date. Trips to Batanes keep a spare morning for this.</p></details>
+   <details><summary>Can I join alone?</summary><p>Yes. Choose “Join a small group”. If you want your own room, ask us for the single-room price in your inquiry.</p></details>
+   <details><summary>Are kids and seniors okay?</summary><p>For most trips, yes. Batad has long stairs and canyoneering has age and health limits, so tell us who is coming and we will suggest the right pace.</p></details>
+   <details><summary>Do I need permits?</summary><p>Some places ask for them. Batanes wants online registration before you fly, and Camiguin uses a visitor QR code. We list what applies in your plan. Rules change, so check again before you travel.</p></details>
+   <details><summary>Is this a real agency?</summary><p>No, this is a demo site. Dungaw, its tours, prices and email address are made up to show what a travel agency’s website can do. The places and travel facts are real.</p></details>
+  </div>
+ </div>
+</section>
+
+<!-- INQUIRY -->
+<section class="ask" id="ask">
+ <div class="wrap ask-g">
+  <div class="ask-w"><div class="win" id="askWin"><span class="win-glass"><img id="askView" src="images/w-elnido.webp" width="600" height="640" alt="" loading="lazy"></span><span class="win-shade" id="askShade"><i></i></span><img class="win-frame" src="images/frame.webp" width="560" height="781" alt="" loading="lazy"></div><p id="askP">Every answer opens the shade a little.</p></div>
+  <div>
+   <h2 class="h2">Where to?</h2>
+   <form id="askF" novalidate>
+    <div class="f"><label for="aName">Your name</label><input id="aName" name="name" autocomplete="name" required><p class="err"></p></div>
+    <div class="f"><label for="aMail">Email</label><input id="aMail" name="email" type="email" autocomplete="email" inputmode="email" required><p class="err"></p></div>
+    <div class="f"><label for="aTour">Tour</label><select id="aTour" name="tour" required><option value="">Choose a place</option></select><p class="err"></p></div>
+    <div class="f f2"><div><label for="aMonth">Month</label><select id="aMonth" name="month" required><option value="">Choose</option></select><p class="err"></p></div><div><label for="aPpl">People</label><input id="aPpl" name="people" type="number" inputmode="numeric" min="1" max="30" required><p class="err"></p></div></div>
+    <div class="f"><label for="aMsg">Anything we should know? <small>Optional</small></label><textarea id="aMsg" name="message" rows="3"></textarea></div>
+    <button class="btn" type="submit"><span>Send my inquiry</span></button>
+    <p class="fine" id="askNote">Demo form. Nothing is sent or saved.</p>
+   </form>
+   <div class="sent" id="sent" tabindex="-1" hidden><h3>Thanks, <span id="sentN"></span>.</h3><p id="sentT"></p><button type="button" class="link" id="again">Send another</button></div>
+   <p class="mail">Prefer email? <span>hello@dungaw.example</span> <small>(sample address)</small></p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="foot">
+ <p class="giant" aria-hidden="true">Dungaw</p>
+ <div class="wrap">
+  <p class="foot-l"><b>Dungaw</b> is Tagalog for leaning out of a window to look.</p>
+  <p>This is a demo website. The agency, tours, prices and contact details are samples and cannot be booked. Place facts were checked on December 20, 2026. Please confirm current fees, schedules and rules before you travel.</p>
+  <details class="cred"><summary>Photo credits</summary><ul id="cred"></ul><p>Photos are free to use under the Unsplash and Pexels licences. Colors and crops were adjusted, and the airline mark on the wing was removed.</p></details>
+ </div>
+</footer>
+
+<dialog class="sheet" id="sheet" aria-labelledby="shT"><div class="sheet-in" id="sheetIn"></div></dialog>
+<div id="fx" popover="manual" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="pl" viewBox="0 0 48 48"><path fill="currentColor" d="M46 24c0-2-2.600-3.200-6.200-3.200H29.600L17.800 4.200h-4.400l5.600 16.600H9.800L5.600 15.200H2.400L4.800 24l-2.400 8.800h3.200l4.200-5.600H19l-5.600 16.600h4.400l11.800-16.600h10.200C43.400 27.200 46 26 46 24z"/></symbol></svg>
+<script src="photos.js"></script>
+<script src="tours.js"></script>
+<script src="window.js"></script>
+<script src="app.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
